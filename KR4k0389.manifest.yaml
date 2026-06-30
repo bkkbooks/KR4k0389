@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR4k0389/v1
+canonical_location: https://kanripo.org/bkk/KR4k0389/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 武敏之三十國春秋一卷
+  identifiers:
+    krp: KR4k0389
+  tags:
+    kr-categories: KR4k
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0389.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR4k0389_001.yaml, hash: 'sha256:788ff246c55e6d3fbcb84c27d89e88cfefcf9832715c6fe42a52406899d96e68'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4k0389_001.markers.yaml, hash: 'sha256:cbf1416f93f9e2b58f1e87d39433d8605b3173a8be8234911d471901a22a0c4c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4k0389_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 708
+  label: 武敏之三十國春秋
+  type: section
+  level: 1
+hash: sha256:bcee8fcea7b9d985ccac2aebcff2036e22854289ba37db0e13e61b065dfda138
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
