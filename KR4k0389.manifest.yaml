@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR4k0389_001.yaml, hash: 'sha256:788ff246c55e6d3fbcb84c27d89e88cfefcf9832715c6fe42a52406899d96e68'}
+  - {seq: 1, filename: KR4k0389_001.yaml, hash: 'sha256:f15d95fb265c82350146a495bb439bcf6644ddca3fc9c4d3f3f43209b927d123'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR4k0389_001.markers.yaml, hash: 'sha256:cbf1416f93f9e2b58f1e87d39433d8605b3173a8be8234911d471901a22a0c4c'}
+  - {seq: 1, role: markers, filename: assets/KR4k0389_001.markers.yaml, hash: 'sha256:34a28e9720e06b1b408d7b54edb526d65efc981f8a16fc5c8c1d8c76f67a2e7c'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 武敏之三十國春秋
   type: section
   level: 1
-hash: sha256:bcee8fcea7b9d985ccac2aebcff2036e22854289ba37db0e13e61b065dfda138
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:af9e1ba0e4a8e99eab4c48ad8bc2aa0144f1798406b3b17b5daf722e70ddbd70
