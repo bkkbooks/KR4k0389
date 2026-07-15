@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR4k0389/v1
 canonical_location: https://kanripo.org/bkk/KR4k0389/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 武敏之三十國春秋一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR4k0389_001.yaml, hash: 'sha256:f15d95fb265c82350146a495bb439bcf6644ddca3fc9c4d3f3f43209b927d123'}
+  - {seq: 1, filename: KR4k0389_001.yaml, hash: 'sha256:c5785963201e78a618f6af23b4e70834c4659e8f6c36059e5c4a4cbf4f6fe4ef'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR4k0389_001.markers.yaml, hash: 'sha256:34a28e9720e06b1b408d7b54edb526d65efc981f8a16fc5c8c1d8c76f67a2e7c'}
+  - {seq: 1, role: markers, filename: assets/KR4k0389_001.markers.yaml, hash: 'sha256:ff083d997e8d5a3c816a9bd4fba59075b148f4853d29919361601a85e4955d09'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 武敏之三十國春秋
   type: section
   level: 1
-hash: sha256:af9e1ba0e4a8e99eab4c48ad8bc2aa0144f1798406b3b17b5daf722e70ddbd70
+hash: sha256:e169fcb60d4e3712c7b0e4f84da79b341f0f1684e11661f02ddb57ee4d3f8c98
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
